@@ -1,0 +1,103 @@
+[
+  {
+    "type": "file",
+    "name": ".gitignore",
+    "path": ".gitignore"
+  },
+  {
+    "type": "file",
+    "name": "eslint.config.js",
+    "path": "eslint.config.js"
+  },
+  {
+    "type": "file",
+    "name": "index.html",
+    "path": "index.html"
+  },
+  {
+    "type": "file",
+    "name": "package.json",
+    "path": "package.json"
+  },
+  {
+    "type": "folder",
+    "name": "public",
+    "path": "public",
+    "children": [
+      {
+        "type": "file",
+        "name": "vite.svg",
+        "path": "public\\vite.svg"
+      }
+    ]
+  },
+  {
+    "type": "file",
+    "name": "README.md",
+    "path": "README.md"
+  },
+  {
+    "type": "folder",
+    "name": "src",
+    "path": "src",
+    "children": [
+      {
+        "type": "file",
+        "name": "App.css",
+        "path": "src\\App.css"
+      },
+      {
+        "type": "file",
+        "name": "App.tsx",
+        "path": "src\\App.tsx"
+      },
+      {
+        "type": "folder",
+        "name": "assets",
+        "path": "src\\assets",
+        "children": [
+          {
+            "type": "file",
+            "name": "react.svg",
+            "path": "src\\assets\\react.svg"
+          }
+        ]
+      },
+      {
+        "type": "file",
+        "name": "index.css",
+        "path": "src\\index.css"
+      },
+      {
+        "type": "file",
+        "name": "main.tsx",
+        "path": "src\\main.tsx"
+      }
+    ]
+  },
+  {
+    "type": "file",
+    "name": "tsconfig.app.json",
+    "path": "tsconfig.app.json"
+  },
+  {
+    "type": "file",
+    "name": "tsconfig.json",
+    "path": "tsconfig.json"
+  },
+  {
+    "type": "file",
+    "name": "tsconfig.node.json",
+    "path": "tsconfig.node.json"
+  },
+  {
+    "type": "file",
+    "name": "vite.config.ts",
+    "path": "vite.config.ts"
+  },
+  {
+    "type": "file",
+    "name": "yarn.lock",
+    "path": "yarn.lock"
+  }
+]
